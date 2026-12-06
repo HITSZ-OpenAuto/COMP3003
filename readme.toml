@@ -1,7 +1,7 @@
 course_name = "计算机网络"
 course_code = "COMP3003"
 repo_type = "normal"
-description = "哈尔滨工业大学（深圳）计算机网络课程资料。"
+description = ""
 
 [lecturers]
 
@@ -36,7 +36,7 @@ name = "王京华"
 content = "26年23AISZ班授课老师，人特别好不会紧抓考勤。"
 
 [[sections]]
-title = "在线资源"
+title = "网络资源"
 
 [[sections.items]]
 content = "- [本部 MOOC](https://www.icourse163.org/course/HIT-154005)：内容以及教授顺序都与上课不太一样，但是 PPT 基本相似，可以作为参考。"
@@ -64,6 +64,15 @@ PPT：所有老师统一。中英文夹杂，图示略有不清，两本教材�
 
 [[sections]]
 title = "关于考试"
+
+[[sections.items]]
+content = """
+### 2019 级
+
+PPT + PPT 例题 + 往年题 + 作业题 + 王道，重要性依次递减。（2019 级适用）
+
+老师照例会捞√
+"""
 
 [[sections.items]]
 content = """
@@ -99,10 +108,6 @@ content = """
 [[sections.items]]
 content = """
 ### 2019 级
-
-PPT + PPT 例题 + 往年题 + 作业题 + 王道，重要性依次递减。（2019 级适用）
-
-老师照例会捞√
 
 实验内容涵盖有 **编程设计型** 和 **配置验证型** 两种类型，总共 9 个小实验。
 
